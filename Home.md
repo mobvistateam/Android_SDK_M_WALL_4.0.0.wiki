@@ -134,7 +134,7 @@ steps:
 ```
      
 ### Release the SDK
-   protected void onDestroy() {
+     protected void onDestroy() {
 		mobvistaAd.release();
 		super.onDestroy();
      }
