@@ -38,6 +38,7 @@ And in application tag, add the following activity:'
 ***Facebook SDK integration***
 > NOTES:
 > * Facebook needs android API level 9 or higher
+> * Facebook needs to improt AudienceNetwork.jar to your libs
 
     
     
