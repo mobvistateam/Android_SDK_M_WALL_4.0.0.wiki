@@ -51,6 +51,7 @@ steps:
 2. load ad data (campaign, see below)    
 3. create your UI stuff (the icon)    
 4. register the view (your icon in step 2) to SDK    
+5. release SDK
     
 Sample：
 ```java
@@ -96,6 +97,7 @@ steps:
 1. initialization SDK   
 2. get icon drawable (optional)    
 3. show the wall    
+4. release SDK
 
 ```java
 
@@ -131,7 +133,11 @@ steps:
 
 ```
      
-     
+### Release the SDK
+       protected void onDestroy() {
+		mobvistaAd.release();
+		super.onDestroy();
+	}
      
 
 
